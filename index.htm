@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job application tracker</title>
+    <!-- ✅ Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bg-blue-600 text-white p-6 shadow-md text-center rounded-b-lg">
+    <h1 class="text-4xl font-bold mb-2">Job Application Tracker</h1>
+    <p class="text-lg font-light text-white">Track where you’ve applied and what’s next.</p> 
+  </header>
+
+  <button id="theme-toggle" class="theme-toggle">Theme</button>
+
+  <main>
+    <section id="add-job" class="max-w-3xl mx-auto mt-10 p-6 bg-white rounded-lg shadow-md">
+    <form id="job-form" class="grid grid-cols-1 gap-4">
+      <div>
+        <label for="company-name" class="block font-semibold">Company Name:</label>
+        <input type="text" id="company-name" name="company-name" required class="w-full mt-1 p-2 border rounded" />
+      </div>
+
+      <div>
+        <label for="job-title" class="block font-semibold">Job Title:</label>
+        <input type="text" id="job-title" name="job-title" required class="w-full mt-1 p-2 border rounded" />
+      </div>
+
+      <div>
+        <label for="application-status" class="block font-semibold">Application Status:</label>
+      <select id="application-status" name="application-status" required class="w-full mt-1 p-2 border rounded">
+        <option value="applied">Applied</option>
+        <option value="interviewing">Interviewing</option>
+        <option value="offer">Offer</option>
+        <option value="rejected">Rejected</option>
+      </select>
+      </div>
+
+      <div>
+        <label for="date-applied" class="block font-semibold">Date Applied:</label>
+        <input type="date" id="date-applied" name="date-applied" required class="w-full mt-1 p-2 border rounded" />
+      </div>
+
+      <div>
+        <label for="notes" class="block font-semibold">Notes:</label>
+        <textarea id="notes" name="notes" rows="3" class="w-full mt-1 p-2 border rounded"></textarea>
+      </div>
+
+      <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded">
+        ➕ Add Job
+      </button>
+    </form>
+    </section>
+
+    <section id="job-list" class="max-w-5xl mx-auto mt-12 p-6 bg-white rounded-lg shadow-md">
+      <h2 class="text-2xl font-bold mb-4 text-gray-800">📋 Saved Job Applications</h2>
+
+      <div class="overflow-x-auto">
+        <table id="job-table" class="min-w-full border border-gray-200">
+          <thead class="bg-gray-100 text-gray-700">
+            <tr>
+              <th class="py-2 px-4 text-left">Company Name</th>
+              <th class="py-2 px-4 text-left">Job Title</th>
+              <th class="py-2 px-4 text-left">Status</th>
+              <th class="py-2 px-4 text-left">Date Applied</th>
+              <th class="py-2 px-4 text-left">Notes</th>
+              <th class="py-2 px-4 text-left">Action</th>
+            </tr>
+          </thead>
+         
+          <tbody id="job-table-body" class="text-gray-800">
+            <!-- JS will populate job rows here -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+  <p>© 2025 Siphephisiwe M. | Version 1.0 | Built with ❤️</p>
+  </footer>
+
+  <!-- Chatbot Widget -->
+  <div id="chatbot-container" class="chatbot hidden"></div>
+  <div class="chat-header">
+    <button id="clear-chat" class="mt-2 text-sm text-green-500 hover:underline">Clear Chat</button>
+    <span>🤖 Ask TrackerBot</span>
+    <button id="close-chatbot">×</button>
+  </div>
+  <div class="chat-body" id="chat-body">
+    <div class="bot-msg">Hi! I'm TrackerBot. How can I help you?</div>
+  </div>
+  <form id="chat-form">
+    <input type="text" id="user-input" placeholder="Type your question..." />
+    <button type="submit">Send</button>
+  </form>
+</div>
+
+<!-- Floating Button -->
+<button id="chat-toggle" class="chat-toggle">💬</button>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

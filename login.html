@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login form</title>
+</head>
+<body>
+    <p>Welcome. Please log in</p>
+
+    <main>
+        <form>
+            <label for="usermameInput">Username:</label><input type=""text id="username" place holder="Enter your username" required></input><br><br>
+            <label for="emailInput">Email:</label><input type="email" id="email" place holder="Enter your email" required></input><br><br>
+            <label for="passwordInput">Password:</label><input type="password" id="password" place holder="Enter your password" required></input><br><br>
+            <button id="login-button" onclick="verifyUser">Login</button>
+            <p id="message"></p>
+        </form>    
+    </main>
+
+    <script>
+        function verifyUser(){
+            var username = document.getElementById("username").value;
+            var email = document.getElementById("email").value;
+            var password = document.getElementById("password").value;
+
+            checkUserCreds(username, email, password);
+        }
+
+        function userCreds(username, email, password){
+
+            var systemUsername = "Siphephisiwe"
+            var systemEmail = "nyathisiphepisiwe1@gmail.com"
+            var systemPassword = "6X2BWW3XQZ"
+
+            if(username == systemUsername && email == systemEmail && password == systemPassword){
+                document.getElementById("message").innerHTML= 'logging in...';
+            }
+            else{
+                document.getElementById("message").innerHTML = 'incorrect credentials, please try again';
+            }
+
+        }
+    </script> 
+</body>
+</html>
