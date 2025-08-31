@@ -24,4 +24,4 @@ Built with **HTML, CSS, and JavaScript**.
 
 1. Clone the repository  
    ```bash
-   git clone https://github.com/YOUR-USERNAME/job-application-tracker.git
+   git clone https://github.com/Siphephisiwe-coder/job-application-tracker.git
