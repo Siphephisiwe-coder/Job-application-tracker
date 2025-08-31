@@ -81,7 +81,7 @@ renderJobs();
 
 const themeToggleBtn = document.getElementById('theme-toggle');
 const currentTheme = localStorage.getItem('theme') || 'light';
-document.documentElement.setAttribute('data-theme', currentTheme);
+document.documentElement.setAttribute('dark-theme', currentTheme);
 
 themeToggleBtn.addEventListener('click', () => {
   const newTheme = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
@@ -169,4 +169,3 @@ function getBotReply(message) {
 document.getElementById("clear-chat").addEventListener("click", () => {
   document.getElementById("chat-log").innerHTML = '';
 });
-m

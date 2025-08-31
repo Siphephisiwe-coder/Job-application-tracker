@@ -14,7 +14,7 @@
     <p class="text-lg font-light text-white">Track where you’ve applied and what’s next.</p> 
   </header>
 
-  <button id="theme-toggle" class="theme-toggle">Theme</button>
+  <button id="theme-toggle" class="dark-theme">Theme</button>
 
   <main>
     <section id="add-job" class="max-w-3xl mx-auto mt-10 p-6 bg-white rounded-lg shadow-md">
@@ -79,13 +79,9 @@
     </section>
 
   </main>
-
-  <footer>
-  <p>© 2025 Siphephisiwe M. | Version 1.0 | Built with ❤️</p>
-  </footer>
-
+  
   <!-- Chatbot Widget -->
-  <div id="chatbot-container" class="chatbot hidden"></div>
+  <div id="chatbot-container" class="chatbot hidden">
   <div class="chat-header">
     <button id="clear-chat" class="mt-2 text-sm text-green-500 hover:underline">Clear Chat</button>
     <span>🤖 Ask TrackerBot</span>
@@ -98,10 +94,13 @@
     <input type="text" id="user-input" placeholder="Type your question..." />
     <button type="submit">Send</button>
   </form>
+  <!-- Floating Button -->
+  
 </div>
-
-<!-- Floating Button -->
-<button id="chat-toggle" class="chat-toggle">💬</button>
+   <button id="chat-toggle" class="chat-toggle">💬</button>
+  <footer>
+   <p>© 2025 Siphephisiwe M. | Version 1.0 | Built with ❤️</p>
+  </footer>
 
 <script src="script.js"></script>
 
